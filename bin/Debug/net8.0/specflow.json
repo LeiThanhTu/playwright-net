@@ -1,0 +1,15 @@
+{
+  "stepAssemblies": [{ "assembly": "Allure.ReqnrollPlugin" }],
+  "bindingCulture": {
+    "language": "en-us"
+  },
+  "generator": {
+    "allowDebugGeneratedFiles": true
+  },
+  "plugins": [
+    {
+      "name": "Allure",  
+      "path": "bin\\Debug\\net8.0"
+    }
+  ]
+}
